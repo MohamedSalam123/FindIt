@@ -7,4 +7,7 @@
 Thumbs.db
 
 # Local configuration
-config/database.local.php
+config/database.local.phpconfig/database.php
+config/findit_db.sql
+config/database.php
+config/*.sql

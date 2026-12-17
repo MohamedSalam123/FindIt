@@ -1,0 +1,521 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+
+.main-header {
+    background-color: #142d4e;
+    color: white;
+    padding: 20px 0;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #55c2da;
+}
+
+/* Footer */
+.main-footer {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 60px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .main-header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #142d4e, #245b83);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero h2 {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #e0eaf2;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #55c2da;
+    color: #142d4e;
+}
+
+.btn-primary:hover {
+    background-color: #ffffff;
+}
+
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: #142d4e;
+}
+
+/* Features Section */
+.features {
+    padding: 70px 0;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #142d4e;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+.feature-card h3 {
+    color: #245b83;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #667788;
+    font-size: 15px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Browse Items Page */
+
+.browse-section {
+    padding: 60px 0;
+    min-height: 500px;
+}
+
+.browse-section h2 {
+    color: #142d4e;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.browse-section > .container > p {
+    color: #667788;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 14px 25px;
+    background-color: #142d4e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.filter-box {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.filter-box select {
+    padding: 12px;
+    width: 220px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    background-color: white;
+}
+
+.items-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.items-container h3 {
+    color: #245b83;
+    margin-bottom: 15px;
+}
+
+.items-container p {
+    color: #8996a3;
+}
+
+@media (max-width: 768px) {
+    .search-box,
+    .filter-box {
+        flex-direction: column;
+    }
+
+    .filter-box select {
+        width: 100%;
+    }
+}
+
+/* Report Item Page */
+
+.report-section {
+    padding: 60px 0;
+}
+
+.report-form-container {
+    max-width: 750px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.report-form-container h2 {
+    color: #142d4e;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.report-form-container > p {
+    color: #667788;
+    margin-bottom: 30px;
+}
+
+.report-form-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.report-form-container label {
+    font-weight: bold;
+    color: #263445;
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+
+.report-form-container input,
+.report-form-container textarea,
+.report-form-container select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.report-form-container textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.submit-btn {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #142d4e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #245b83;
+}
+
+@media (max-width: 768px) {
+    .report-form-container {
+        padding: 25px 20px;
+    }
+}
+
+/* Item Card */
+
+.item-card {
+    background-color: #f4f7fb;
+    border: 1px solid #dce4ed;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.item-card h4 {
+    color: #142d4e;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.item-card p {
+    color: #667788;
+    margin-bottom: 8px;
+}
+
+/* University Branding */
+
+.main-header {
+    background-color: #ffffff;
+    border-bottom: 3px solid #8f1728;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 150px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.brand span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #8f1728;
+}
+
+.main-header nav a {
+    color: #343a40;
+    transition: 0.3s;
+}
+
+.main-header nav a:hover {
+    color: #8f1728;
+}
+
+/* New Mansoura University Theme */
+
+:root {
+    --nmu-maroon: #8f1728;
+    --nmu-maroon-dark: #701020;
+    --nmu-gray: #343a40;
+    --nmu-light: #f5f5f7;
+    --nmu-white: #ffffff;
+}
+
+body {
+    background-color: var(--nmu-light);
+    color: var(--nmu-gray);
+}
+
+/* Header */
+.main-header {
+    background-color: var(--nmu-white);
+    border-bottom: 3px solid var(--nmu-maroon);
+}
+
+.main-header nav a:hover {
+    color: var(--nmu-maroon);
+}
+
+/* Footer */
+.main-footer {
+    background-color: var(--nmu-maroon);
+    color: var(--nmu-white);
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--nmu-maroon-dark),
+        var(--nmu-maroon)
+    );
+}
+
+/* Buttons */
+.btn-primary,
+.search-box button,
+.submit-btn {
+    background-color: var(--nmu-maroon);
+    color: var(--nmu-white);
+}
+
+.btn-primary:hover,
+.search-box button:hover,
+.submit-btn:hover {
+    background-color: var(--nmu-maroon-dark);
+}
+
+.btn-secondary:hover {
+    color: var(--nmu-maroon);
+}
+
+/* Headings */
+.features h2,
+.browse-section h2,
+.report-form-container h2 {
+    color: var(--nmu-maroon);
+}
+
+/* Cards */
+.feature-card h3,
+.items-container h3,
+.item-card h4 {
+    color: var(--nmu-maroon);
+}
+
+/* Forms */
+.report-form-container input:focus,
+.report-form-container textarea:focus,
+.report-form-container select:focus,
+.search-box input:focus,
+.filter-box select:focus {
+    outline: none;
+    border-color: var(--nmu-maroon);
+    box-shadow: 0 0 0 3px rgba(143, 23, 40, 0.12);
+}
+
+/* Item Cards */
+.item-card {
+    background-color: var(--nmu-white);
+    border-color: #e0dadd;
+}
+
+/* Browse Item Images */
+
+.item-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
